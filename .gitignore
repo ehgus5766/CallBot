@@ -1,0 +1,11 @@
+# virtualenv
+.venv/
+.venv310/
+
+# python
+__pycache__/
+*.pyc
+
+# archive / binary
+*.tar.xz
+*.zip
